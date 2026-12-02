@@ -112,7 +112,7 @@ The `./lib/cpu/` tree is empty on GitHub because native binaries and model files
 
 DocumentReader is **CPU-only** — there is no `gpu\` package.
 
-**[DocumentReader Windows runtime (Google Drive)](https://drive.google.com/drive/folders/1Cjc-RxIe_eE5TQzR7Tgf9FPW4a02rF2Z?usp=sharing)**
+**[DocumentReader Windows runtime (Google Drive)](https://drive.google.com/drive/folders/1YfHUwnXO0E2NSvS_81nTNO2z3mKVO85g?usp=sharing)**
 
 1. Clone the repo (if you have not already):
 

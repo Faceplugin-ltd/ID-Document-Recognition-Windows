@@ -11,7 +11,7 @@ goto :ready
 echo ERROR: .\lib\cpu\ is empty.
 echo.
 echo Download all files from Google Drive into .\lib\cpu\:
-echo   https://drive.google.com/drive/folders/1Cjc-RxIe_eE5TQzR7Tgf9FPW4a02rF2Z?usp=sharing
+echo   https://drive.google.com/drive/folders/1YfHUwnXO0E2NSvS_81nTNO2z3mKVO85g?usp=sharing
 echo.
 echo Need:
 echo   .\lib\cpu\DocumentReaderSDK.dll
