@@ -3,20 +3,20 @@ setlocal
 cd /d "%~dp0"
 
 if not exist "%~dp0lib\cpu\DocumentReaderSDK.dll" goto :need_lib
-if not exist "%~dp0lib\cpu\dcr-eng.dll" goto :need_lib
-if not exist "%~dp0lib\cpu\dcr.fpk" goto :need_lib
+if not exist "%~dp0lib\cpu\dcf-eng.dll" goto :need_lib
+if not exist "%~dp0lib\cpu\dcf.fpk" goto :need_lib
 goto :ready
 
 :need_lib
 echo ERROR: .\lib\cpu\ is empty.
 echo.
 echo Download all files from Google Drive into .\lib\cpu\:
-echo   https://drive.google.com/drive/folders/1YfHUwnXO0E2NSvS_81nTNO2z3mKVO85g
+echo   https://drive.google.com/drive/folders/1Cjc-RxIe_eE5TQzR7Tgf9FPW4a02rF2Z?usp=sharing
 echo.
 echo Need:
 echo   .\lib\cpu\DocumentReaderSDK.dll
-echo   .\lib\cpu\dcr-eng.dll
-echo   .\lib\cpu\dcr.fpk
+echo   .\lib\cpu\dcf-eng.dll
+echo   .\lib\cpu\dcf.fpk
 echo.
 exit /b 1
 
